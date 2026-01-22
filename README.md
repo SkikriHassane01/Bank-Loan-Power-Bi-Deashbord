@@ -1,14 +1,14 @@
-# Bank Loan Analysis Dashboard - Power BI Project
+# Bank Loan Analysis Dashboard -  Excel Project
 
 ### Summary Dashboard
-[summary Deashbord](images/summary.png)
+![summary Deashbord](images/summary.png)
 
 ### Overview Dashboard
-[Overview Deashbord](images/Overview.png)
+![Overview Deashbord](images/Overview.png)
 
 ## Project Overview
 
-This Power BI dashboard project provides comprehensive insights into bank lending operations, enabling data-driven decision-making through visual analytics of loan portfolio performance, borrower profiles, and key financial metrics.
+This Excel dashboard project provides comprehensive insights into bank lending operations, enabling data-driven decision-making through visual analytics of loan portfolio performance, borrower profiles, and key financial metrics.
 
 ## 🎯 Project Objectives
 
