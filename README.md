@@ -1,10 +1,24 @@
-# Bank Loan Analysis Dashboard -  Excel Project
+# Bank Loan Analysis Dashboard
+
+## 1.Excel
 
 ### Summary Dashboard
 ![summary Deashbord](images/summary.png)
 
 ### Overview Dashboard
 ![Overview Deashbord](images/Overview.png)
+
+## 2. Power Bi
+
+### Summary Dashboard
+![summary Deashbord](images/power_bi_Summary.png)
+
+### Overview Dashboard
+![Overview Deashbord](images/power_bi_Overview.png)
+
+### Details Dashboard
+![Overview Dashboard](images/power_bi_Details.png)
+
 
 ## Project Overview
 
