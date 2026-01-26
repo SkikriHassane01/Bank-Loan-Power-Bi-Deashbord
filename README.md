@@ -1,14 +1,6 @@
 # Bank Loan Analysis Dashboard
 
-## 1.Excel
-
-### Summary Dashboard
-![summary Deashbord](images/summary.png)
-
-### Overview Dashboard
-![Overview Deashbord](images/Overview.png)
-
-## 2. Power Bi
+## 1. Power Bi
 
 ### Summary Dashboard
 ![summary Deashbord](images/power_bi_Summary.png)
@@ -18,6 +10,26 @@
 
 ### Details Dashboard
 ![Overview Dashboard](images/power_bi_Details.png)
+
+
+## 2. Tableau
+
+### Summary Dashboard
+![summary Deashbord](images/Tableau_Summary.png)
+
+### Overview Dashboard
+![Overview Deashbord](images/Tableau_Overview.png)
+
+
+## 1.Excel
+
+### Summary Dashboard
+![summary Deashbord](images/summary.png)
+
+### Overview Dashboard
+![Overview Deashbord](images/Overview.png)
+
+
 
 
 ## Project Overview
